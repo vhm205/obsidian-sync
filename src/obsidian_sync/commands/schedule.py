@@ -16,6 +16,7 @@ def cron_setup(schedule: str, vault_path: str):
 
     click.echo(f"Setting up scheduled task for command: '{command_to_schedule}'")
     click.echo(f"Schedule: {schedule}")
+    click.echo(f"System: {system}")
 
     if system == "Linux" or system == "Darwin":
         click.echo("\nRun the following command to open your crontab for editing:")
